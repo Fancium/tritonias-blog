@@ -14,7 +14,6 @@ Tritonia is now live in public beta.
 
 Starting today, players can jump into a living maritime strategy world where every city, fleet, alliance, and expansion decision shapes the balance of power across the seas.
 
-![Tritonia harbor skyline](./images/public-beta-cover.jpg)
 
 ## What Is Tritonia?
 
@@ -52,5 +51,3 @@ That includes:
 If you have been waiting for the right moment to set sail, this is it.
 
 Create your city, secure your economy, assemble your fleets, and begin carving out your place in Tritonia.
-
-[Play Tritonia](https://tritonia.gg/auth?mode=signup)
